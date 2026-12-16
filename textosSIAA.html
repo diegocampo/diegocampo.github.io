@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textos modelo SIAA: ensayo crítico y reseña argumentativa</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#001489;--red:#e30613;--gold:#fbb117;--ink:#222;--soft:#f1f1f1;--mut:#5b5b5b;
+--c1:#dfe5ff;--c2:#dcf1e3;--c3:#fff0c2;--c4:#fde0e0;--c5:#dcedf7;--c6:#ebe2f6}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--navy);font-family:"Open Sans",Segoe UI,Arial,sans-serif;color:var(--ink);padding:28px 16px 40px}
+.card{position:relative;max-width:1180px;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.35);padding:34px 44px 26px;overflow:hidden;
+background-image:radial-gradient(#e6e9f5 1.2px,transparent 1.4px);background-size:9px 9px;background-repeat:no-repeat;background-position:right top;}
+.card::before{content:"";position:absolute;left:0;top:22px;width:32px;height:92px;background:var(--red)}
+.card::after{content:"";position:absolute;inset:0;background:#fff;z-index:0;
+-webkit-mask-image:linear-gradient(135deg,transparent 0,transparent 8%,#000 28%);mask-image:linear-gradient(135deg,transparent 0,transparent 8%,#000 28%)}
+.card>*{position:relative;z-index:1}
+.kicker{color:var(--red);font-weight:700;font-size:13px;margin:0 0 6px 18px}
+h1{color:var(--navy);font-size:26px;line-height:1.25;margin:0 0 6px 18px;font-weight:700}
+.sub{margin:0 0 20px 18px;color:var(--mut);font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.tab{font:inherit;font-size:14px;font-weight:600;border:2px solid var(--navy);background:#fff;color:var(--navy);padding:9px 14px;border-radius:8px;cursor:pointer;text-align:left;line-height:1.25}
+.tab small{display:block;font-weight:400;font-size:12px;color:var(--mut)}
+.tab[aria-selected=true]{background:var(--navy);color:#fff}
+.tab[aria-selected=true] small{color:#ffd37a}
+.tab:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.heads,.row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 30px}
+.heads{border-bottom:2px solid var(--navy);padding-bottom:6px;margin-bottom:4px;font-weight:700;color:var(--navy);font-size:15px}
+.row{padding:16px 0;border-bottom:1px solid #e4e4e4}
+.row:last-child{border-bottom:0}
+.txt p{margin:0 0 8px;font-size:15.5px;line-height:1.65}
+.txt .tit{font-weight:700;color:var(--navy);font-size:18px;line-height:1.35}
+.txt .aut{color:var(--mut);font-size:14px}
+.txt .ref{font-size:13.5px;color:#333;border-top:1px dashed #bbb;padding-top:8px;margin-top:10px}
+.foro{margin-top:14px;border:2px solid var(--navy);border-radius:8px;overflow:hidden}
+.foro h4{margin:0;background:var(--navy);color:#fff;font-size:14.5px;padding:7px 12px}
+.foro .enun{padding:10px 12px;background:#f7f8fd;font-size:14px;line-height:1.55}
+.foro .enun p{margin:0 0 6px;font-size:14px}
+.foro .enun .q{font-weight:600;color:var(--navy)}
+.foro textarea.esp{display:block;width:100%;margin:0;padding:10px 12px;min-height:150px;border:0;border-top:2px dashed var(--gold);border-radius:0;font:inherit;font-size:14px;line-height:1.55;color:var(--ink);background:#fff;resize:vertical}
+.foro textarea.esp:focus{outline:3px solid var(--gold);outline-offset:-3px}
+.autin{font:inherit;font-size:14px;border:0;border-bottom:1px solid #aaa;background:transparent;padding:2px 4px;width:min(320px,70%);color:var(--ink)}
+.autin:focus{outline:2px solid var(--gold)}
+.finalbar{margin-top:16px;padding-top:16px;border-top:2px solid var(--navy);text-align:right}
+.btn{font:inherit;font-size:14.5px;font-weight:700;background:var(--gold);color:var(--navy);border:0;border-radius:999px;padding:11px 22px;cursor:pointer}
+.btn:hover{filter:brightness(.95)}
+.btn:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.btn.sec{background:#fff;color:var(--navy);border:2px solid var(--navy);padding:9px 18px}
+#doc{display:none;max-width:860px;margin:0 auto}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.bar .btn.sec{border-color:#fff;background:transparent;color:#fff}
+.bar .msg{color:var(--gold);font-weight:600;font-size:14px}
+.paper{background:#fff;color:#111;padding:64px 72px;border-radius:4px;box-shadow:0 10px 40px rgba(0,0,0,.35);font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.75}
+.paper p{margin:0 0 14px;text-align:justify;text-indent:1.6em}
+.paper .ptitle{font-size:22px;font-weight:700;text-align:center;text-indent:0;line-height:1.35;margin-bottom:10px}
+.paper .pauthor{text-align:center;text-indent:0;margin-bottom:30px;color:#333}
+.paper .psec{font-size:17px;margin:26px 0 10px;color:#111}
+.paper .psub{font-size:14.5px;font-style:italic;text-indent:0;text-align:left;color:#333;margin:-4px 0 12px}
+.paper .pref{text-indent:-1.6em;margin-left:1.6em;font-size:14.5px;text-align:left}
+.paper .pfirma{text-indent:0;margin-top:26px}
+.paper .pgris{color:#888;font-style:italic}
+@media (max-width:820px){.paper{padding:32px 20px}}
+.txt .firma{margin-top:12px;color:var(--mut);font-size:14px}
+.s{padding:1px 2px;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.c1{background:var(--c1)}.c2{background:var(--c2)}.c3{background:var(--c3)}.c4{background:var(--c4)}.c5{background:var(--c5)}.c6{background:var(--c6)}
+.note{background:var(--soft);border-left:4px solid var(--navy);border-radius:0 6px 6px 0;padding:12px 14px;font-size:14px;line-height:1.55;align-self:start}
+.note h3{margin:0 0 5px;font-size:14.5px;color:var(--navy)}
+.note p{margin:0 0 7px}
+.note .seed{background:#fff;border:1px solid #d8d8d8;border-radius:5px;padding:7px 9px}
+.legend{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:5px}
+.legend li{display:grid;grid-template-columns:86px 1fr;gap:8px;align-items:start}
+.chip{display:inline-block;text-align:center;font-weight:600;font-size:12.5px;padding:2px 6px;border-radius:4px;color:#222}
+.foot{margin-top:14px;font-size:12px;color:var(--mut)}
+@media (max-width:820px){.card{padding:26px 18px}.heads{display:none}.row{grid-template-columns:1fr;gap:10px}h1{font-size:21px}}
+@media print{.bar{display:none!important}.paper{box-shadow:none;padding:0}body.vista-doc{background:#fff;padding:0}body{background:#fff;padding:0}.card{box-shadow:none}.tab[aria-selected=false]{display:none}.panel{display:block!important}}
+</style>
+</head>
+<body>
+<main class="card">
+  <p class="kicker">Texto borrador final</p>
+  <h1>Propuesta argumentativa del sistema SIAA: cuatro textos modelo</h1>
+  <p class="sub">Mismo resumen analítico (párrafo 2), distinto desarrollo en el párrafo 3. Dos ensayos críticos y dos reseñas argumentativas.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panels"></div>
+  <p class="foot">Lectura y Escritura · Semana 1 · Tema 1</p>
+</main>
+<div id="doc">
+  <div class="bar">
+    <button class="btn sec" onclick="cerrarDoc()">Volver a los textos</button>
+    <button class="btn" onclick="window.print()">Imprimir o guardar como PDF</button>
+    <button class="btn" onclick="copiarDoc()">Copiar texto</button>
+    <span class="msg" id="msg" role="status"></span>
+  </div>
+  <article class="paper" id="paper"></article>
+</div>
+
+<script>
+const AUTOR = "[Nombre completo del estudiante]";
+const RESUMEN = "Gutiérrez-Monsalve, Garzón y Segura-Cardona (2021) estudian qué se relaciona con el bajo rendimiento académico en una cohorte de 399 estudiantes y sostienen que los registros que la universidad ya tiene bastan para reconocer a quienes están en riesgo y los factores que lo acompañan. Se apoyan en que las universidades ya deben reportar esos datos al Ministerio de Educación Nacional (MEN) y a otros entes que regulan la Educación Superior, así que usarlos no exige gastar más en encuestas. Lo muestran con sus cálculos: quienes cursan los primeros tres semestres corren un riesgo mucho mayor de bajo rendimiento que quienes están entre séptimo y décimo, y repetir materias o cancelar más también lo aumenta, mientras avanzar de nivel o tener subsidio lo reduce. Por eso concluyen que los primeros semestres son el momento más importante para acompañar a los estudiantes. Sin embargo, su acierto del 100 % al identificar el bajo rendimiento no convence, porque la regla se ajustó justamente para lograrlo; además, lo que hallan son asociaciones, no causas, en una sola cohorte de una universidad. En resumen, estos datos sirven para señalar dónde mirar, pero aún no para anticipar quién tendrá bajo rendimiento; queda por saber si sumar aspectos personales y emocionales mejora esa alerta y si los resultados se repiten en otras universidades.";
+const REF = "[1] J. A. Gutiérrez-Monsalve, J. Garzón, and A. M. Segura-Cardona, “Factores asociados al rendimiento académico en estudiantes universitarios,” Formación universitaria, vol. 14, no. 1, pp. 13–24, 2021, doi: 10.4067/S0718-50062021000100013.";
+
+const FORO_PLACEHOLDER = "Pega o escribe aquí tu aporte al foro de la semana 3 (mínimo 3 párrafos).";
+const foro = i => `<div class="foro"><h4>Retomamos foro semana 3</h4><div class="enun"><p>Con base en los resultados, evidencias y conclusiones construidas en tu Tarea 3, redacta una postura propia, fundamentada y analítica de mínimo 3 párrafos orientada a resolver el siguiente interrogante central:</p><p class="q">¿Cómo puede articular una universidad pública (como la nuestra) los hallazgos de la investigación científica, las métricas técnicas del SPADIES y las exigencias de alta calidad para diseñar una política real, integral y efectiva contra la deserción estudiantil?</p></div><textarea class="esp" id="foro${i}" aria-label="Aporte al foro de la semana 3" placeholder="${FORO_PLACEHOLDER}"></textarea></div>`;
+
+const ROLES = {
+  ensayo: [
+    ["Tesis","Tu postura en una oración clara. Se anuncia con verbos como “sostengo” o “defiendo”."],
+    ["Razón","El porqué de la tesis; responde a “¿por qué es así?”."],
+    ["Dato","Evidencia del artículo, citada con [1]. Una razón sin dato es solo opinión."],
+    ["Objeción","La mejor crítica a tu postura, planteada con honestidad."],
+    ["Refutación","Tu respuesta a la objeción; se enlaza con “sin embargo” o “aun así”."],
+    ["Propuesta","Qué haría el sistema: datos usados, control humano y auditoría."]
+  ],
+  resena: [
+    ["Valoración","Tu juicio sobre el texto reseñado, dicho de frente."],
+    ["Criterio","La vara con la que mides: pertinencia, solidez, alcance."],
+    ["Aporte","Lo que el artículo ofrece, con dato citado [1]."],
+    ["Límite","Lo que el artículo no permite afirmar; honestidad sobre sus debilidades."],
+    ["Uso","Cómo lo valioso se traduce en una regla del sistema SIAA."],
+    ["Juicio","Cierre del párrafo: veredicto matizado."]
+  ]
+};
+
+const NOTES = {
+  ensayo: [
+    ["Párrafo 1 · Carátula e introducción","Presenta el tema y compromete una postura. El título adelanta la tesis y el nombre completo identifica al autor. La introducción responde dos preguntas: ¿de qué trata? y ¿qué se va a discutir? Anuncia hacia dónde va el texto sin gastar todavía los argumentos. Debajo va el espacio del foro de la semana 3: copia allí tu aporte completo, porque es el punto de partida de tu postura."],
+    ["Párrafo 2 · Resumen analítico","Es idéntico en los cuatro textos. Dice qué estudia el artículo, con qué lo sustenta, dónde es débil y qué queda abierto. En el ensayo es el terreno común: el lector ve de qué evidencia parte tu postura antes de que la defiendas. Fíjate en el “Sin embargo”, donde el resumen pasa de describir a evaluar."],
+    ["Párrafo 3 · Propuesta argumentativa","Es el único párrafo que cambia. En el ensayo crítico es el núcleo: tesis propia, razón, dato, objeción, refutación y propuesta. Cada color marca la función de una oración. Regla práctica: una idea por oración y ninguna razón sin dato."],
+    ["Párrafo 4 · Conclusiones y referencias","Cierra sin abrir frentes nuevos: retoma la tesis con otras palabras, resume la razón principal y proyecta una consecuencia o una pregunta pendiente (aquí, el límite señalado en el resumen). No añade datos. Las referencias van en formato IEEE, numeradas en el orden en que se citan."],
+    ["Párrafo 5 · Declaración de uso de IA","Es una declaración de transparencia, no un resumen. En primera persona: qué herramienta usaste, para qué tarea y qué decidiste tú. Termina con tu firma autógrafa. Declarar es una práctica de honestidad académica, no una confesión."]
+  ],
+  resena: [
+    ["Párrafo 1 · Carátula e introducción","Identifica la obra y anticipa tu mirada. El título nombra el texto reseñado, y la introducción dice qué obra es (autores, año, revista) y desde qué pregunta la vas a leer. El nombre completo del autor va en la carátula. Debajo va el espacio del foro de la semana 3: copia allí tu aporte completo, porque es el punto de partida de tu valoración."],
+    ["Párrafo 2 · Resumen analítico","Es idéntico en los cuatro textos. En la reseña es la parte informativa: antes de juzgar una obra, el lector necesita saber qué plantea. Resume con tus palabras, conserva el orden objeto, argumento, evaluación y síntesis, y marca con “sin embargo” el paso de describir a valorar."],
+    ["Párrafo 3 · Propuesta argumentativa","Es el único párrafo que cambia. En la reseña argumentativa no defiendes una tesis sobre un tema: sostienes un juicio sobre el texto. Dices qué valoras, con qué criterio, qué aporta, qué no permite afirmar y cómo lo usarías. Cada color marca una función. Regla práctica: todo juicio lleva criterio y evidencia."],
+    ["Párrafo 4 · Conclusiones y referencias","Cierra con el veredicto y la recomendación: ¿vale la pena leer o usar el texto?, ¿para qué y con qué precauciones? Retoma la valoración del párrafo 3 sin añadir datos. Las referencias van en formato IEEE, numeradas por orden de citación."],
+    ["Párrafo 5 · Declaración de uso de IA","Es una declaración de transparencia. En primera persona: qué herramienta usaste, para qué tarea y qué decidiste tú. Termina con tu firma autógrafa."]
+  ]
+};
+
+const TEXTS = [
+ { tab:"Semáforo por Carrera", kind:"Ensayo crítico", g:"ensayo",
+   seed:"Postura: una nota límite única es injusta; la propuesta calibra el umbral según la carrera.",
+   title:"Un semáforo con criterio: por qué el riesgo académico no se mide con una sola nota",
+   intro:"Alertar a tiempo a un estudiante en riesgo es una decisión con consecuencias, y por eso importa con qué vara se mide. Este ensayo parte de un estudio sobre rendimiento académico y defiende que esa vara no puede ser la misma para todas las carreras.",
+   p3:[[1,"Sostengo que la universidad no debería medir el riesgo académico con una sola nota límite, y que un semáforo de alertas calibrado por carrera es una forma más justa de usar los datos que ya existen."],
+       [2,"La razón es que una misma nota no significa lo mismo en todas partes: un umbral único genera falsas alarmas en unos programas y deja sin ver a quienes necesitan ayuda en otros."],
+       [3,"Según el estudio, en Ingeniería la alerta empieza por debajo de 3.20, mientras que en Ciencias Sociales empieza por debajo de 3.70 [1]."],
+       [4,"Podría objetarse que varios umbrales vuelven el sistema más complejo y difícil de explicar."],
+       [5,"Sin embargo, esa complejidad cuesta menos que acompañar a quien no lo necesita y pasar por alto a quien sí."],
+       [6,"Por eso el semáforo usaría solo notas, materias canceladas y semestre, y excluiría el sexo y la ciudad de origen para no discriminar; la luz amarilla o roja solo avisaría, y sería un profesor consejero quien llame al estudiante, mientras cada semestre se auditaría que ninguna carrera quede marcada de más."]],
+   concl:"En conclusión, el riesgo académico no se mide igual en todas las carreras, y un semáforo con umbrales propios, datos mínimos, decisión humana y auditoría periódica permite usar los registros existentes sin discriminar. Como advierte el resumen analítico, estos datos sirven para señalar dónde mirar y no para anticipar quién fallará; por eso el semáforo debe entenderse como una invitación a conversar y no como un veredicto.",
+   ia:"Declaro que usé [ChatGPT / Claude / Gemini] para explorar posibles objeciones a mi tesis y revisar la ortografía. La tesis, la selección de los datos y la redacción final son míos, y verifiqué las cifras en el artículo original." },
+ { tab:"Escudo de Primer Año", kind:"Reseña argumentativa", g:"resena",
+   seed:"Juicio: el artículo sirve para decidir a quién ayudar primero, no para castigar.",
+   title:"Reseña de “Factores asociados al rendimiento académico en estudiantes universitarios”: una base para el Escudo de Primer Año",
+   intro:"Esta reseña valora el artículo de Gutiérrez-Monsalve, Garzón y Segura-Cardona (2021), publicado en Formación universitaria, desde una pregunta práctica: si sirve para decidir a quién ayudar primero cuando el presupuesto no alcanza para todos.",
+   p3:[[1,"Valoro el artículo como una base útil para decidir a quién acompañar primero, aunque insuficiente para decidir por sí solo."],
+       [2,"El criterio que aplico es si la evidencia ayuda a repartir recursos escasos, pues el presupuesto de bienestar alcanza solo para el 20 % de los estudiantes."],
+       [3,"En ese sentido el aporte es claro: los tres primeros semestres presentan 5.1 veces más riesgo de bajo rendimiento, y tener beca se asocia con un riesgo menor (OR = 0.52) [1]."],
+       [5,"Por eso el Escudo de Primer Año vigilaría solo de primero a tercer semestre, usaría la beca y las materias repetidas como datos, dejaría fuera el tipo de colegio, pues el estudio no halló diferencia, y armaría una lista sugerida de quién necesita tutoría primero."],
+       [4,"Con todo, son asociaciones de una sola cohorte: la lista orienta, no sentencia, y el sistema tendría prohibido quitar becas o bloquear matrículas; no tener beca sería motivo de ayuda, nunca de castigo."],
+       [6,"En suma, el artículo sirve para priorizar apoyos, no para sancionar."]],
+   concl:"En conclusión, el artículo de Gutiérrez-Monsalve et al. merece una lectura favorable como guía para concentrar tutorías y becas en los primeros semestres, con la reserva de que sus hallazgos son asociaciones de una sola cohorte. Recomiendo usarlo para construir una lista de apoyo supervisada por personas y repetir el análisis en otras universidades antes de generalizar.",
+   ia:"Declaro que usé [ChatGPT / Claude / Gemini] para revisar si mis criterios de valoración eran claros y para corregir la redacción. El juicio sobre el artículo y la selección de las cifras son míos, y las verifiqué en el texto original." },
+ { tab:"Check-in Voluntario", kind:"Ensayo crítico", g:"ensayo",
+   seed:"Postura: los datos emocionales solo son aceptables si son voluntarios y confidenciales.",
+   title:"Datos que no se exigen: un check-in voluntario para completar las alertas académicas",
+   intro:"Las notas dicen cómo le fue a un estudiante, pero no siempre por qué. Este ensayo examina si vale la pena preguntarle por su ánimo y bajo qué condiciones esa pregunta deja de ser invasiva.",
+   p3:[[1,"Sostengo que sumar información emocional a las notas puede mejorar las alertas, pero solo si el estudiante decide darla y si esa información permanece confidencial."],
+       [2,"La razón es que las notas no lo explican todo: a veces un estudiante cancela materias por ansiedad o por problemas personales, no por falta de capacidad."],
+       [3,"Según el estudio, con datos solo académicos el modelo no pasa de un AUC de 0.87 porque faltan aspectos personales y psicosociales, aunque medirlos en todos sería caro e invasivo [1]."],
+       [4,"Podría objetarse que, si se quiere un mejor modelo, la encuesta debería ser obligatoria para todos."],
+       [5,"Aun así, obligar a revelar el estado de ánimo vulneraría la privacidad y volvería poco confiables las respuestas."],
+       [6,"Por eso propongo un check-in mensual de tres preguntas, con permiso expreso, cruzado con las materias canceladas; los profesores no verían las respuestas, un aviso confidencial llegaría solo a psicología cuando coincidan cancelaciones y estrés alto, y se auditaría que nadie sea obligado a responder ni vea afectado su puntaje académico por hacerlo."]],
+   concl:"En conclusión, las notas señalan dónde mirar, pero no siempre por qué un estudiante se aleja; el check-in voluntario ofrece una vía para completar esa mirada si protege la privacidad y se mantiene fuera del alcance de los docentes. Queda pendiente comprobar si estos aspectos personales realmente mejoran la alerta y si el resultado se repite en otras universidades.",
+   ia:"Declaro que usé [ChatGPT / Claude / Gemini] para discutir objeciones éticas a mi tesis y revisar la cohesión del texto. La postura, la selección de los datos y la redacción final son míos, y verifiqué las cifras en el artículo original." },
+ { tab:"Radar de Materias Filtro", kind:"Reseña argumentativa", g:"resena",
+   seed:"Juicio: el artículo permite mirar el curso y no solo al estudiante.",
+   title:"Reseña de “Factores asociados al rendimiento académico en estudiantes universitarios”: del estudiante al curso",
+   intro:"Esta reseña lee el artículo de Gutiérrez-Monsalve, Garzón y Segura-Cardona (2021) con una pregunta distinta a la habitual: si sus datos permiten mirar los cursos y no solo señalar estudiantes.",
+   p3:[[1,"Valoro el artículo como un aporte que permite cambiar la pregunta: de qué estudiante fracasa a qué curso está fallando."],
+       [2,"El criterio es si la evidencia permite intervenir sobre las condiciones de enseñanza y no solo sobre las personas."],
+       [3,"Según el estudio, el número de estudiantes por salón y la forma de enseñar influyen en el rendimiento en carreras como Derecho e Ingeniería [1]."],
+       [5,"A partir de ello, el Radar de Materias Filtro contaría repitentes y cancelaciones por materia junto con el tamaño del grupo, y excluiría la edad y el salario del profesor para no crear prejuicios; si más del 30 % del grupo va mal, apagaría las alertas individuales y enviaría una sugerencia al coordinador de carrera para revisar el curso."],
+       [4,"Con todo, el estudio muestra asociaciones y no causas, así que un curso con muchos repitentes es una señal para revisar y no una prueba de mala docencia."],
+       [6,"En suma, el artículo respalda usar los datos para dar apoyo pedagógico al docente y nunca para sancionarlo."]],
+   concl:"En conclusión, el artículo es una lectura recomendable para quien quiera mirar el curso y no solo al estudiante, siempre que sus datos se usen como señal para el apoyo pedagógico. Recomiendo contrastar los resultados con otras cohortes y universidades antes de modificar cursos a gran escala.",
+   ia:"Declaro que usé [ChatGPT / Claude / Gemini] para comprobar que mi juicio estuviera sustentado en el artículo y para pulir la redacción. La valoración y la selección de las cifras son mías, y las verifiqué en el texto original." }
+];
+
+const tabs = document.getElementById("tabs"), panels = document.getElementById("panels");
+
+TEXTS.forEach((t, i) => {
+  const roles = ROLES[t.g], notes = NOTES[t.g];
+  const b = document.createElement("button");
+  b.className = "tab"; b.role = "tab"; b.id = "t" + i;
+  b.setAttribute("aria-controls", "p" + i);
+  b.innerHTML = `${t.tab}<small>${t.kind}</small>`;
+  b.onclick = () => show(i);
+  tabs.appendChild(b);
+
+  const used = []; t.p3.forEach(([r]) => { if (!used.includes(r)) used.push(r); });
+  const p3 = t.p3.map(([r, s]) => `<span class="s c${r}">${s}</span>`).join(" ");
+  const legend = used.map(r => `<li><span class="chip c${r}">${roles[r-1][0]}</span><span>${roles[r-1][1]}</span></li>`).join("");
+  const note = (n, extra = "") => `<div class="note"><h3>${n[0]}</h3><p>${n[1]}</p>${extra}</div>`;
+
+  const rows = [
+    [`<p class="tit">${t.title}</p><p class="aut">Autor: <input class="autin" id="aut${i}" placeholder="${AUTOR}" aria-label="Nombre completo del autor"></p><p>${t.intro}</p>${foro(i)}`, note(notes[0])],
+    [`<p>${RESUMEN}</p>`, note(notes[1])],
+    [`<p>${p3}</p>`, note(notes[2], `<p class="seed"><b>En esta semilla.</b> ${t.seed}</p><ul class="legend">${legend}</ul>`)],
+    [`<p>${t.concl}</p><p class="ref">${REF}</p>`, note(notes[3])],
+    [`<p>${t.ia}</p><p class="firma">Firma autógrafa: ______________________</p>`, note(notes[4])]
+  ];
+
+  const d = document.createElement("section");
+  d.className = "panel"; d.id = "p" + i; d.role = "tabpanel"; d.setAttribute("aria-labelledby", "t" + i);
+  d.innerHTML = `<div class="heads"><div>Texto (${t.kind.toLowerCase()})</div><div>Cómo se escribe cada párrafo</div></div>` +
+    rows.map(r => `<div class="row"><div class="txt">${r[0]}</div>${r[1]}</div>`).join("") +
+    `<div class="finalbar"><button class="btn" onclick="verDoc(${i})">Ver texto borrador final</button></div>`;
+  panels.appendChild(d);
+});
+
+function show(n) {
+  TEXTS.forEach((_, i) => {
+    document.getElementById("t" + i).setAttribute("aria-selected", i === n);
+    document.getElementById("p" + i).style.display = i === n ? "block" : "none";
+  });
+}
+tabs.addEventListener("keydown", e => {
+  const cur = TEXTS.findIndex((_, i) => document.getElementById("t" + i).getAttribute("aria-selected") === "true");
+  if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+    const n = (cur + (e.key === "ArrowRight" ? 1 : TEXTS.length - 1)) % TEXTS.length;
+    show(n); document.getElementById("t" + n).focus();
+  }
+});
+let actual = 0;
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const partes = s => s.split(/\n+/).map(x => x.trim()).filter(Boolean);
+
+function armar(i) {
+  const t = TEXTS[i];
+  const autor = document.getElementById("aut" + i).value.trim() || AUTOR;
+  const foroPs = partes(document.getElementById("foro" + i).value);
+  const vacio = "[Aquí va tu aporte al foro de la semana 3]";
+  const html = [], txt = [];
+  const add = (cls, h, plain) => { html.push(h); if (plain !== undefined) txt.push(plain); };
+
+  add("", `<p class="ptitle">${esc(t.title)}</p>`, t.title);
+  add("", `<p class="pauthor">${esc(autor)}</p>`, autor);
+
+  add("", `<h2 class="psec">1. Carátula e introducción</h2>`, "1. Carátula e introducción");
+  add("", `<p>${esc(t.intro)}</p>`, t.intro);
+  add("", `<p class="psub">Postura retomada del foro de la semana 3</p>`, "Postura retomada del foro de la semana 3");
+  if (foroPs.length) foroPs.forEach(p => add("", `<p>${esc(p)}</p>`, p));
+  else add("", `<p class="pgris">${vacio}</p>`, vacio);
+
+  add("", `<h2 class="psec">2. Resumen analítico</h2>`, "2. Resumen analítico");
+  add("", `<p>${esc(RESUMEN)}</p>`, RESUMEN);
+
+  const sec3 = "3. Propuesta argumentativa del sistema SIAA";
+  const sub3 = "Fundamentación técnica y ética para la construcción de un sistema inteligente de analítica académica";
+  add("", `<h2 class="psec">${sec3}</h2><p class="psub">${sub3}</p>`, sec3 + "\n" + sub3);
+  const p3 = t.p3.map(x => x[1]).join(" ");
+  add("", `<p>${esc(p3)}</p>`, p3);
+
+  add("", `<h2 class="psec">4. Conclusiones</h2>`, "4. Conclusiones");
+  add("", `<p>${esc(t.concl)}</p>`, t.concl);
+  add("", `<h2 class="psec">Referencias</h2><p class="pref">${esc(REF)}</p>`, "Referencias\n" + REF);
+
+  add("", `<h2 class="psec">5. Declaración de uso de IA</h2>`, "5. Declaración de uso de IA");
+  add("", `<p>${esc(t.ia)}</p>`, t.ia);
+  add("", `<p class="pfirma">Firma autógrafa: ______________________</p>`, "Firma autógrafa: ______________________");
+  return { html: html.join(""), text: txt.join("\n\n") };
+}
+
+function verDoc(i) {
+  actual = i;
+  document.getElementById("paper").innerHTML = armar(i).html;
+  document.getElementById("msg").textContent = "";
+  document.querySelector(".card").style.display = "none";
+  document.getElementById("doc").style.display = "block";
+  document.body.classList.add("vista-doc");
+  window.scrollTo(0, 0);
+}
+function cerrarDoc() {
+  document.getElementById("doc").style.display = "none";
+  document.querySelector(".card").style.display = "";
+  document.body.classList.remove("vista-doc");
+  window.scrollTo(0, 0);
+}
+function copiarDoc() {
+  const texto = armar(actual).text, msg = document.getElementById("msg");
+  const ok = () => { msg.textContent = "Texto copiado"; };
+  const respaldo = () => {
+    const ta = document.createElement("textarea");
+    ta.value = texto; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); ok(); } catch (e) { msg.textContent = "No se pudo copiar"; }
+    ta.remove();
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(ok).catch(respaldo);
+  else respaldo();
+}
+
+show(0);
+</script>
+</body>
+</html>
