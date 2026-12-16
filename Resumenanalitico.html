@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Resumen analítico, paso a paso</title>
+<meta name="claude:search" content="Taller interactivo en español para aprender a redactar un resumen analítico de un artículo científico sobre rendimiento académico universitario. Guía en cinco pasos: extraer lo literal, identificar tesis, premisas e inferencias, cazar falacias y ensamblar un párrafo estructurado de una página. Estilo de diapositiva institucional azul.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f5fc;--sf:#fff;--ink:#0b1550;--mu:#55618f;--bd:#d6dcf2;--pr:#17359a;--ok:#0b8a6b;--no:#d9482b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070d2e;--sf:#111a4a;--ink:#e9edff;--mu:#a3aedc;--bd:#2a3880;--pr:#8aa2ff;--ok:#3dd5ae;--no:#ff7a5c}}
+:root[data-theme="dark"]{--bg:#070d2e;--sf:#111a4a;--ink:#e9edff;--mu:#a3aedc;--bd:#2a3880;--pr:#8aa2ff;--ok:#3dd5ae;--no:#ff7a5c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Open Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.hero{background:linear-gradient(135deg,#17359a,#0a1f7a);color:#fff;padding:26px 18px 38px;position:relative}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,#f9b61a 0 28px,#14b8a6 28px 56px,#f26b3a 56px 84px,#6a3fc7 84px 112px,#2f6bff 112px 140px)}
+.in{max-width:920px;margin:0 auto}
+.hero small{opacity:.85;font-weight:600;display:block}
+h1{margin:6px 0 4px;font-size:clamp(26px,5vw,40px);line-height:1.15}
+.hero p{margin:4px 0;opacity:.9}
+nav{display:flex;gap:6px;overflow-x:auto;padding:12px 18px 4px;max-width:920px;margin:0 auto}
+.tab{flex:0 0 auto;border:1px solid var(--bd);background:var(--sf);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+.tab[aria-selected=true]{background:#17359a;color:#fff;border-color:#17359a;font-weight:700}
+#trk{max-width:884px;margin:6px auto 0;height:5px;background:var(--bd);border-radius:9px;overflow:hidden}#bar{height:100%;background:#f9b61a;width:20%;transition:width .3s}
+main{max-width:920px;margin:0 auto;padding:14px 18px 40px}
+h2{margin:8px 0;font-size:24px;color:var(--pr)}
+.card,.q{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin:12px 0}
+.tip{border-left:5px solid #f9b61a;background:var(--sf);padding:10px 14px;border-radius:8px;margin:12px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;background:var(--sf)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);text-align:left}
+th,td{padding:10px 12px;border-bottom:1px solid var(--bd);vertical-align:top}td:first-child{font-weight:700}
+button{font:inherit;cursor:pointer}
+.b{background:#17359a;color:#fff;border:0;border-radius:8px;padding:8px 14px}.b.g{background:transparent;color:var(--pr);border:1px solid var(--bd)}
+.ch{display:flex;flex-wrap:wrap;gap:6px}.ch button{border:1px solid var(--bd);background:transparent;color:var(--ink);border-radius:8px;padding:6px 11px;font-size:14px}
+.ch button:hover:not(:disabled){border-color:var(--pr)}.ch .ok{background:var(--ok);color:#fff;border-color:var(--ok)}.ch .no{background:var(--no);color:#fff;border-color:var(--no)}
+.fb{margin-top:8px;font-size:14.5px;color:var(--mu)}.fb b{color:var(--ink)}.q small{color:var(--mu)}.sc{font-weight:700;color:var(--pr)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;color:#fff;border-radius:6px;padding:2px 8px;margin-right:8px}
+.t1{background:#2f6bff}.t2{background:#0f9d8a}.t3{background:#d9552b}.t4{background:#6a3fc7}.t5{background:#a47500}
+.row{display:flex;gap:10px;align-items:flex-start;margin:8px 0}.row>span:last-child{flex:1}
+.arrow{text-align:center;color:var(--mu);margin:-2px 0}
+.nv{display:flex;justify-content:space-between;margin-top:20px}
+textarea{width:100%;min-height:190px;border:1px solid var(--bd);border-radius:10px;padding:12px;background:var(--sf);color:var(--ink);font:inherit}
+.m1,.m2,.m3,.m4{border-bottom:3px solid}.m1{border-color:#2f6bff}.m2{border-color:#0f9d8a}.m3{border-color:#d9552b}.m4{border-color:#6a3fc7}
+.model{text-align:justify;line-height:1.75}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:0 18px 30px}
+.t6{background:#c0392b}.o{border-bottom:3px solid;padding-bottom:1px}.tg{font-size:10px;font-weight:800;letter-spacing:.04em}
+.pk{display:block;width:100%;text-align:left;margin:6px 0;border:1px solid var(--bd);background:transparent;color:var(--ink);border-radius:8px;padding:8px 12px;font-size:14.5px}.pk:hover:not(:disabled){border-color:var(--pr)}.pk.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.pk.no{background:var(--no);color:#fff;border-color:var(--no)}
+.fr{margin:6px 0;color:var(--mu)}.pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+</style></head><body>
+<header class="hero"><div class="in">
+<small>Universidad del Cauca · Facultad de Ingeniería Electrónica y Telecomunicaciones</small>
+<h1>Resumen analítico, paso a paso</h1>
+<p>Lectura y Escritura · Semana 1 · Tema 1 · Periodo 2026-2</p>
+<p><b>Artículo de trabajo:</b> Factores asociados al rendimiento académico en estudiantes universitarios, <i>Formación Universitaria</i> 14(1), 2021.</p>
+</div></header>
+<nav id="tabs"></nav><div id="trk"><div id="bar"></div></div>
+<main>
+<details class="card"><summary style="cursor:pointer;font-weight:700;color:var(--pr)">Glosario: qué significa cada sigla</summary>
+<div class="tw"><table style="min-width:520px"><tbody>
+<tr><td>RA</td><td><b>Rendimiento académico.</b> En el artículo se mide con el promedio de notas del semestre (escala de 1 a 5). “Bajo RA” = promedio por debajo del umbral de su área.</td></tr>
+<tr><td>OR</td><td><b>Odds ratio</b> (razón de probabilidades u “oportunidades”; el artículo la llama “razón de riesgo”). Compara qué tan probable es el bajo RA en un grupo frente a otro. OR = 1: sin diferencia; mayor que 1: más riesgo; menor que 1: protege.</td></tr>
+<tr><td>IC 95 %</td><td><b>Intervalo de confianza del 95 %.</b> Rango donde probablemente está el valor real. Si incluye el 1, ese OR no es concluyente.</td></tr>
+<tr><td>AUC</td><td><b>Area Under the Curve</b> (área bajo la curva ROC). Dice qué tan bien el modelo separa a quienes tienen bajo RA de quienes no: 0,5 equivale al azar y 1 es perfecto. Los autores piden más de 0,9 para poder predecir.</td></tr>
+<tr><td>ROC</td><td><b>Receiver Operating Characteristic</b> (característica operativa del receptor). Es la curva con la que se calcula el AUC.</td></tr>
+<tr><td>Sensibilidad y especificidad</td><td>Sensibilidad: porcentaje de estudiantes con bajo RA que el modelo detecta. Especificidad: porcentaje de estudiantes sin problema que el modelo reconoce como tales. El artículo las usa de forma intercambiada en un pasaje.</td></tr>
+<tr><td>AIC</td><td><b>Akaike Information Criterion</b> (criterio de información de Akaike). Ayuda a elegir el modelo más sencillo que explica bien los datos.</td></tr>
+<tr><td>Wald y valor p</td><td>La prueba de Wald decide si el efecto de una variable es significativo; aquí se acepta cuando p es menor que 0,05.</td></tr>
+<tr><td>MEN</td><td><b>Ministerio de Educación Nacional</b> de Colombia.</td></tr>
+<tr><td>ES</td><td><b>Educación Superior.</b> En el artículo también nombra a los entes que la regulan.</td></tr>
+<tr><td>UCO</td><td><b>Universidad Católica de Oriente</b>, la universidad privada del noroeste de Colombia que se estudia.</td></tr>
+<tr><td>RIACES</td><td><b>Red Iberoamericana para el Aseguramiento de la Calidad en la Educación</b>, que agrupa a varios países de la región.</td></tr>
+</tbody></table></div></details>
+<section class="p">
+<h2>1 · El producto final</h2>
+<p>Al terminar tendrás <b>un solo párrafo estructurado, de una página (≈ 350–450 palabras)</b>. No se escribe de corrido: se construye por partes, y cada parte sale de un paso del taller.</p>
+<div class="tw"><table><thead><tr><th>Parte del resumen</th><th>Descripción de la función</th><th>Se trabaja en</th></tr></thead><tbody>
+<tr><td><span class="tag t1">A</span>Objeto de estudio y tesis central</td><td>Se indica brevemente el tema tratado y la afirmación principal del autor, en una o dos oraciones.</td><td>Pasos 2 y 3</td></tr>
+<tr><td><span class="tag t2">B</span>Argumentación principal</td><td>Se describen las premisas teóricas y las inferencias que el autor utiliza para sostener su tesis, señalando los pilares conceptuales o evidencias.</td><td>Paso 3</td></tr>
+<tr><td><span class="tag t3">C</span>Evaluación crítica</td><td>Se analizan la solidez y pertinencia de las premisas, identificando fortalezas, debilidades o vacíos argumentativos.</td><td>Paso 4</td></tr>
+<tr><td><span class="tag t4">D</span>Síntesis y líneas de investigación</td><td>Se resume brevemente los hallazgos principales y se sugieren posibles preguntas o investigaciones futuras relacionadas con el tema.</td><td>Paso 5</td></tr>
+</tbody></table></div>
+<div class="tip"><b>Ruta:</b> literal → tesis → premisas e inferencias → caza de falacias → ensamblaje. El paso 4 es el filtro: lo que no pase por ahí no debe llegar a tu párrafo.</div>
+</section>
+
+<section class="p" hidden>
+<h2>2 · Extraer lo literal</h2>
+<p>Antes de interpretar, localiza en el texto seis anclas. Para cada una, <b>busca primero tú</b> y luego revela la cita con su página.</p>
+<div id="lit"></div>
+<div class="tip"><b>Regla:</b> la cita literal es tu <i>evidencia de trabajo</i> (con comillas y página). En el resumen final se <b>parafrasea</b>; nunca se pega.</div>
+</section>
+
+<section class="p" hidden>
+<h2>3 · Tesis, premisas e inferencias</h2>
+<p>Fórmula de la tesis: <b>objeto + afirmación + condición</b>. Redáctala en una oración y compárala.</p>
+<div class="card"><button class="b" id="bt">Ver tesis propuesta</button><p id="th" hidden style="margin:10px 0 0"><span class="tag t1">TESIS</span>Las variables de los sistemas administrativos, sin instrumentos adicionales, permiten clasificar el bajo rendimiento académico e identificar factores asociados (nivel, repitencia, subsidio), aunque no bastan para predecirlo.</p></div>
+<h3>Mapa del argumento</h3>
+<div class="card">
+<div class="row"><span class="tag t2">PREMISAS</span><span>P1 El RA se mide temprano y se vincula con la deserción (p. 14). P2 Las universidades ya reportan estas variables al MEN (Ministerio de Educación Nacional) y a otros entes de Educación Superior (p. 15). P3 Los umbrales de RA difieren por área (p. 17).</span></div><div class="arrow">▼</div>
+<div class="row"><span class="tag t1">EVIDENCIA</span><span>E1 Umbrales de 3,2 (ingeniería) a 3,7 (sociales, educación). E2 OR (odds ratio, razón de probabilidades): Veces (repetir materias) 3,8; Nivel (semestre) 0,74; Subsidio (beca) 0,52. E3 Niveles 1–3: OR 5,1 (p. 17–22).</span></div><div class="arrow">▼</div>
+<div class="row"><span class="tag t3">INFERENCIAS</span><span>I1 Los primeros semestres son los más críticos para intervenir. I2 Para predecir se necesitan variables psicosociales, con costo adicional.</span></div>
+</div>
+<h3>Practica: ¿qué es cada enunciado?</h3><div id="qa"></div>
+</section>
+
+<section class="p" hidden>
+<h2>4 · Caza de falacias</h2>
+<p>La evaluación crítica es donde más se repiten errores ajenos. Antes de escribir cada frase, hazte cinco preguntas:</p>
+<div class="card"><ol style="margin:0;padding-left:20px"><li>¿Esa cifra se <b>midió</b> o se <b>construyó</b>?</li><li>¿Es <b>asociación</b> o causa?</li><li>¿A quién se puede <b>generalizar</b>?</li><li>¿Dice OR, riesgo o probabilidad? ¿Está bien nombrada la métrica?</li><li>¿No significativo es lo mismo que <b>sin efecto</b>? ¿El texto coincide con las tablas?</li></ol></div>
+<p>Clasifica cada enunciado. La respuesta incluye cómo escribirlo sin caer en la trampa.</p>
+<div id="qb"></div>
+</section>
+
+<section class="p" hidden>
+<h2>5 · Armar el párrafo, pieza por pieza</h2>
+<p>Un buen resumen se construye como una cadena: cada frase tiene un trabajo. Aquí lo armas viendo cómo crece.</p>
+<div class="card"><b>Las partes de un argumento</b>
+<div class="pills"><span class="tag t2">PREMISA · de dónde parte</span><span class="tag t5">EVIDENCIA · lo que se midió</span><span class="tag t3">INFERENCIA · lo que se concluye</span><span class="tag t1">TESIS · lo que defiende</span><span class="tag t6">PUNTO DÉBIL · lo que no convence</span><span class="tag t4">CIERRE · lo que queda abierto</span></div>
+<p style="margin:0">La <b>premisa</b> y la <b>evidencia</b> sostienen la <b>inferencia</b>, y esta lleva a la <b>tesis</b>. Tu trabajo es reconocerlas, contarlas con tus palabras y decir dónde flaquean.</p></div>
+<div id="bd"></div>
+<h3>Tu párrafo, creciendo</h3>
+<div class="card model" id="out"></div>
+<h3>Ahora, con tus palabras</h3>
+<p style="margin:0 0 6px">Trae el párrafo al borrador y cámbialo: mismas ideas, tu voz, sin copiar las frases.</p>
+<textarea id="ta" placeholder="Tu versión final (una página, un solo párrafo)…"></textarea>
+<p><button class="b g" id="cp2">Traer mi párrafo al borrador</button> <b id="wc"></b></p>
+</section>
+</main>
+<footer>Material de apoyo · Lectura y Escritura · Universidad del Cauca</footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const names=["1 · Producto","2 · Literal","3 · Tesis y argumentos","4 · Falacias","5 · Armar el párrafo"];
+const P=$$("section.p");
+$("#tabs").innerHTML=names.map((n,i)=>'<button class="tab" data-i="'+i+'">'+n+'</button>').join("");
+function go(i){$$(".tab").forEach((t,j)=>t.setAttribute("aria-selected",j==i));P.forEach((p,j)=>p.hidden=j!=i);$("#bar").style.width=(i+1)*20+"%";window.scrollTo({top:0})}
+$("#tabs").onclick=e=>{const b=e.target.closest(".tab");if(b)go(+b.dataset.i)};
+P.forEach((p,i)=>{const d=document.createElement("div");d.className="nv";d.innerHTML=(i?'<button class="b g" data-g="'+(i-1)+'">← Anterior</button>':"<span></span>")+(i<4?'<button class="b" data-g="'+(i+1)+'">Siguiente →</button>':"<span></span>");d.onclick=e=>{const b=e.target.closest("[data-g]");if(b)go(+b.dataset.g)};p.appendChild(d)});
+go(0);
+
+const lit=[
+["Objeto de estudio","¿Qué se quiere determinar?","p. 1 (Resumen)","“determinar las variables asociadas al rendimiento académico universitario (RA)”"],
+["Población y datos","¿Quiénes y cuántos?","p. 3","“399 participantes de una universidad privada del noroeste de Colombia”"],
+["Novedad declarada","¿Qué dice el autor que aporta?","p. 3","“utilice únicamente las variables derivadas de la información administrativa”"],
+["Método","¿Con qué técnicas?","p. 1","“un discriminante canónico y una regresión logística”"],
+["Resultado central","¿Qué hallazgo se destaca?","p. 22","“los estudiantes que se encuentran entre el nivel 1 a 3 tienen 5.1 más probabilidad de tener bajo RA”"],
+["Conclusión y límite","¿Qué admite que falta?","p. 23","“es necesario incorporar otro tipo de variables de tipo psicosocial”"]];
+$("#lit").innerHTML=lit.map((c,i)=>'<div class="card"><span class="tag t5">'+c[0].toUpperCase()+'</span><b>'+c[1]+'</b><div style="margin-top:8px"><button class="b g" data-r="'+i+'">Revelar cita</button></div><div hidden class="fb" id="r'+i+'"><b>'+c[2]+':</b> '+c[3]+(i==4?'<br><b>Ojo:</b> reescribe esta frase en el paso 4; “5.1 más probabilidad” es una redacción imprecisa.':'<br><b>Tu tarea:</b> parafrasea en una oración propia.')+'</div></div>').join("");
+$("#lit").onclick=e=>{const b=e.target.closest("[data-r]");if(b){const r=$("#r"+b.dataset.r);r.hidden=!r.hidden}};
+$("#bt").onclick=()=>$("#th").hidden=false;
+
+function quiz(id,items,opts){const el=$(id);let sc=0,dn=0;
+el.innerHTML=items.map((it,i)=>'<div class="q"><p style="margin:0 0 8px"><b>'+(i+1)+'.</b> '+it.t+' <small>'+it.s+'</small></p><div class="ch">'+opts.map(o=>'<button data-i="'+i+'" data-o="'+o+'">'+o+'</button>').join("")+'</div><div class="fb" hidden></div></div>').join("")+'<p class="sc"></p>';
+el.onclick=e=>{const b=e.target.closest("button[data-o]");if(!b)return;const q=b.closest(".q");if(q.dataset.d)return;q.dataset.d=1;const it=items[+b.dataset.i],ok=b.dataset.o===it.a;if(ok)sc++;dn++;b.classList.add(ok?"ok":"no");q.querySelectorAll("button").forEach(x=>{x.disabled=true;if(x.dataset.o===it.a)x.classList.add("ok")});const f=q.querySelector(".fb");f.hidden=false;f.innerHTML=(ok?"✔ ":"✘ Era <b>"+it.a+"</b>. ")+it.w+(it.f?"<br><b>Escribe así:</b> "+it.f:"");el.querySelector(".sc").textContent="Aciertos: "+sc+" / "+items.length+(dn==items.length?" · ¡Completado!":"")}}
+
+quiz("#qa",[
+{t:"El RA puede medirse en etapas tempranas y se ha considerado variable explicativa de la deserción.",s:"(p. 14)",a:"Premisa",w:"Afirmación de partida apoyada en literatura; justifica por qué estudiar el RA."},
+{t:"Los estudiantes de los niveles 1 a 3 presentan un OR (odds ratio) ajustado de 5,1 de bajo RA (rendimiento académico) frente a los niveles 7 a 10.",s:"(p. 22)",a:"Dato",w:"Es un resultado estimado con el modelo: evidencia, no interpretación."},
+{t:"Por tanto, los primeros semestres son los más críticos para intervenir.",s:"(p. 22, “sugieren”)",a:"Inferencia",w:"Salta del dato a una recomendación; depende de que la asociación se sostenga."},
+{t:"Las universidades ya reportan estas variables administrativas al MEN (Ministerio de Educación Nacional).",s:"(p. 15)",a:"Premisa",w:"Sostiene el argumento de costo: usar lo que ya existe."},
+{t:"Los factores pedagógicos discriminaron poco entre bajo y normal RA, salvo en derecho.",s:"(p. 17)",a:"Dato",w:"Resultado reportado por los autores a partir del análisis discriminante."},
+{t:"Como los umbrales difieren entre áreas, el RA no debe medirse igual en toda la universidad.",s:"(p. 17)",a:"Inferencia",w:"Se deduce de umbrales distintos (3,2 a 3,7)."}
+],["Dato","Premisa","Inferencia"]);
+
+quiz("#qb",[
+{t:"El análisis discriminante clasificó el 100 % de los estudiantes con bajo RA.",s:"(artículo, resumen)",a:"Circularidad",w:"La regla se eligió para capturar al 100 % y el grupo se definió por una cuota del 20 %: el acierto está construido, no es un hallazgo.",f:"El umbral se fijó para identificar a todos los estudiantes de bajo RA (cuota del 20 %); describe el criterio, no la capacidad predictiva."},
+{t:"Las variables institucionales explican el bajo rendimiento académico.",s:"(artículo, conclusiones)",a:"Causa falsa",w:"Es un diseño observacional: hay asociación estadística, no prueba causal.",f:"La repitencia y el nivel se asocian con el bajo RA, sin establecer causalidad."},
+{t:"La beca protege contra el bajo RA en las universidades colombianas.",s:"(borrador de estudiante)",a:"Generalización",w:"Es una cohorte (n = 399) de una universidad privada; el efecto del subsidio fue significativo solo en la UCO global y en educación.",f:"En esta cohorte, tener subsidio se asoció con menor riesgo (OR 0,52)."},
+{t:"Los estudiantes de niveles 1 a 3 tienen 5,1 veces más probabilidad de bajo RA.",s:"(artículo, p. 22)",a:"Imprecisión técnica",w:"5,1 es un OR (odds ratio, razón de oportunidades), no una razón de probabilidades; solo se parecen si el evento es raro, y aquí el bajo RA es el 20 %.",f:"Los estudiantes de niveles 1 a 3 tienen un OR ajustado de 5,1 frente a los de niveles 7 a 10."},
+{t:"Los factores pedagógicos no influyen en el rendimiento.",s:"(borrador de estudiante)",a:"Ausencia ≠ evidencia",w:"Que discriminen poco con datos administrativos no demuestra ausencia de efecto. Además, el texto los llama no significativos, pero la Tabla 2 marca algunos con asterisco (p. ej., Cal. Prof. en la UCO): verifica contra las tablas.",f:"Con las variables disponibles, los factores pedagógicos aportaron poca discriminación; el texto y la Tabla 2 no coinciden del todo."},
+{t:"La especificidad, capacidad de identificar a los de bajo RA, superó el 66 %.",s:"(artículo, p. 20)",a:"Imprecisión técnica",w:"Esa definición corresponde a la sensibilidad; el artículo usa ambos términos de forma intercambiada.",f:"Los modelos identificaron correctamente a más del 66 % de los estudiantes con bajo RA (rotulado “especificidad” en el artículo)."},
+{t:"Con un AUC (área bajo la curva ROC) entre 0,74 y 0,87, los autores reconocen que el modelo debe mejorarse para ser predictivo.",s:"(artículo, p. 20)",a:"Sin problema",w:"Reporta el valor y la limitación que declaran los propios autores."}
+],["Circularidad","Causa falsa","Generalización","Imprecisión técnica","Ausencia ≠ evidencia","Sin problema"]);
+
+const S=[
+{k:"TESIS",c:"t1",col:"#2f6bff",q:"¿Qué defienden los autores?",f:"Los autores estudian ___ y sostienen que ___.",
+pick:[["“se propone establecer los factores explicativos del RA de estudiantes universitarios de pregrado”","p. 3","Es el objetivo: dice qué estudian, no qué defienden."],["“Los estudiantes se distribuyeron en ocho áreas del conocimiento”","p. 3","Es un dato de la muestra."],["“permiten clasificar y establecer los factores que explican el bajo RA universitario”","p. 1","Aquí está lo que afirman."]],a:2,
+s:"Gutiérrez-Monsalve, Garzón y Segura-Cardona (2021) estudian qué se relaciona con el bajo rendimiento académico en una cohorte de 399 estudiantes y sostienen que los registros que la universidad ya tiene bastan para reconocer a quienes están en riesgo y los factores que lo acompañan."},
+{k:"PREMISA",c:"t2",col:"#0f9d8a",q:"¿En qué se apoyan para decirlo?",f:"Se apoyan en que ___, así que ___.",
+pick:[["“los estudiantes que se encuentran entre el nivel 1 a 3 tienen 5.1 más probabilidad de tener bajo RA”","p. 22","Es un resultado calculado: evidencia, no punto de partida."],["“Toda esta información se debe reportar regularmente a los ES [entes reguladores de la Educación Superior] de cada país como el MEN [Ministerio de Educación Nacional] en Colombia con el fin de certificar la calidad de los programas”","p. 15","Es el punto de partida: esos datos ya existen y ya se reportan. Lo que va entre corchetes es una aclaración añadida; el texto original dice solo ES y MEN."],["“los niveles inferiores de formación son los más críticos a la hora de intervenir el bajo RA”","p. 22","Es lo que ellos concluyen: una inferencia."]],a:1,
+s:"Se apoyan en que las universidades ya deben reportar esos datos al Ministerio de Educación Nacional (MEN) y a otros entes que regulan la Educación Superior, así que usarlos no exige gastar más en encuestas."},
+{k:"EVIDENCIA",c:"t5",col:"#a47500",q:"¿Qué muestran para probarlo?",f:"Lo muestran con ___: ___.",
+lit:["“los estudiantes que se encuentran entre el nivel 1 a 3 tienen 5.1 más probabilidad de tener bajo RA”","p. 22","Cuenta el hallazgo con tus palabras y cuida la cifra: 5,1 es un OR (odds ratio): compara riesgos entre grupos, no es “5 veces la probabilidad”."],
+s:"Lo muestran con sus cálculos: quienes cursan los primeros tres semestres corren un riesgo mucho mayor de bajo rendimiento que quienes están entre séptimo y décimo, y repetir materias o cancelar más también lo aumenta, mientras avanzar de nivel o tener subsidio lo reduce."},
+{k:"INFERENCIA",c:"t3",col:"#d9552b",q:"¿Qué concluyen a partir de eso?",f:"Por eso concluyen que ___.",
+lit:["“los niveles inferiores de formación son los más críticos a la hora de intervenir el bajo RA”","p. 22","Fíjate en el verbo del autor: “sugieren”. Es una conclusión prudente, no una prueba."],
+s:"Por eso concluyen que los primeros semestres son el momento más importante para acompañar a los estudiantes."},
+{k:"PUNTO DÉBIL",c:"t6",col:"#c0392b",q:"¿Qué no convence?",f:"Sin embargo, ___, porque ___.",
+lit:["“asignaron las reglas de clasificación que permitieran identificar el 100% de estudiantes con bajo RA”","p. 16","Si la regla se diseñó para acertar siempre, el 100 % no es un descubrimiento. Esa es tu crítica."],
+s:"Sin embargo, su acierto del 100 % al identificar el bajo rendimiento no convence, porque la regla se ajustó justamente para lograrlo; además, lo que hallan son asociaciones, no causas, en una sola cohorte de una universidad."},
+{k:"CIERRE",c:"t4",col:"#6a3fc7",q:"¿Qué queda por resolver?",f:"En resumen, ___. Queda por saber ___.",
+lit:["“es necesario incorporar otro tipo de variables de tipo psicosocial”","p. 23","Los propios autores reconocen el límite: de ahí sale la pregunta pendiente."],
+s:"En resumen, estos datos sirven para señalar dónde mirar, pero aún no para anticipar quién tendrá bajo rendimiento; queda por saber si sumar aspectos personales y emocionales mejora esa alerta y si los resultados se repiten en otras universidades."}];
+const dn={};
+function out(){const ks=Object.keys(dn).sort((a,b)=>a-b);$("#out").innerHTML=ks.length?ks.map(i=>'<span class="o" style="border-color:'+S[i].col+'"><sup class="tg" style="color:'+S[i].col+'">'+S[i].k+'</sup> '+S[i].s+'</span>').join(" "):'<span style="color:var(--mu)">Completa los pasos y tu párrafo aparecerá aquí, con cada frase marcada por su función.</span>'}
+$("#bd").innerHTML=S.map((s,i)=>'<div class="card" id="s'+i+'"><span class="tag '+s.c+'">'+(i+1)+'. '+s.k+'</span><b>'+s.q+'</b><p class="fr">Forma de redactar: <i>'+s.f+'</i></p>'+(s.pick?'<p style="margin:6px 0">Elige la frase del artículo que cumple este papel:</p>'+s.pick.map((p,j)=>'<button class="pk" data-i="'+i+'" data-j="'+j+'">'+p[0]+' <small>('+p[1]+')</small></button>').join(""):'<button class="b g" data-s="'+i+'">Ver la cita y cómo se escribe</button>')+'<div class="fb" hidden></div></div>').join("");
+$("#bd").onclick=e=>{const b=e.target.closest("button");if(!b)return;const fb=b.closest(".card").querySelector(".fb");
+if(b.dataset.s){const i=+b.dataset.s,l=S[i].lit;b.hidden=true;fb.hidden=false;fb.innerHTML="<b>Literal ("+l[1]+"):</b> "+l[0]+"<br>"+l[2]+"<br><b>Se escribe así:</b> "+S[i].s;dn[i]=1;out();return}
+if(b.dataset.j!==undefined){const i=+b.dataset.i,j=+b.dataset.j,s=S[i],ok=j===s.a;b.classList.add(ok?"ok":"no");b.disabled=true;fb.hidden=false;
+if(ok){b.closest(".card").querySelectorAll(".pk").forEach(x=>x.disabled=true);fb.innerHTML="✔ "+s.pick[j][2]+"<br><b>Se escribe así:</b> "+s.s;dn[i]=1;out()}else fb.innerHTML="✘ "+s.pick[j][2]+" Prueba con otra."}};
+function cnt(){const n=($("#ta").value.match(/\S+/g)||[]).length;$("#wc").textContent=n?n+" palabras"+(n<300?" · corto":n<=450?" · longitud adecuada":" · excede una página"):""}
+$("#ta").oninput=cnt;
+$("#cp2").onclick=()=>{$("#ta").value=Object.keys(dn).sort((a,b)=>a-b).map(i=>S[i].s).join(" ");cnt()};
+out();
+</script></body></html>
